@@ -2,12 +2,21 @@
 
 # dependencies
 node_modules/
+package-lock.json
+yarn.lock
 
 # Expo
 .expo/
 dist/
 web-build/
 expo-env.d.ts
+
+# EAS Build
+eas.json.local
+.eas/
+*.apk
+*.aab
+*.ipa
 
 # Native
 .kotlin/
@@ -26,18 +35,46 @@ npm-debug.*
 yarn-debug.*
 yarn-error.*
 
+# IDE
+.vscode/
+.idea/
+*.swp
+*.swo
+*~
+
 # macOS
 .DS_Store
 *.pem
 
+# Firebase credentials — never commit, add via EAS secrets or manually after clone
+google-services.json
+GoogleService-Info.plist
+
+# iOS/Android build directories
+build/
+.gradle/
+
 # local env files
-.env*.local
+.env
+.env.local
+.env.*.local
 
 # typescript
 *.tsbuildinfo
 
+# development
 app-example
 
 # generated native folders
 /ios
 /android
+
+# Testing
+.nyc_output/
+coverage/
+
+# OS files
+Thumbs.db
+.env.development.local
+.env.test.local
+.env.production.local
